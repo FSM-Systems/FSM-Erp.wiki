@@ -1,5 +1,5 @@
 ### Table formatting
-Tables are declared with the bootstrap classes **table, table-condensed ..etc**. This will create a normal table. To make add pagination to the table the jQuery Datatables plugin is used. Once the table has been created simply add:
+Tables are declared with the bootstrap classes **table, table-condensed ..etc**. This will create a normal table. To add pagination to the table the jQuery Datatables plugin is used. Once the table has been created simply add:
 
 >include addons/datatable.pug
 
