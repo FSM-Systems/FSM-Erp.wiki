@@ -2,7 +2,7 @@
 
 For the database functions the CSRF tokens for security are added automatically for update and delete functions. The node `csurf` middleware is added on installation and used throughout the application.
 
-For the insert functions whcih are done from forms, a hidden input will have to be added to the form as follows:
+For the insert functions which are done from forms, a hidden input will have to be added to the form as follows:
 
 ```
 input(type="hidden" name="_csrf" value=_csrf) (PUG format, html works too)
