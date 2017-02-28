@@ -40,7 +40,6 @@ For the autocomplete to work we need to add a hidden input after the element for
 
 **.nodb**: Defines a column that must not be inserted into the database table. The value will be discarded from the query but will be visible in the template. Used with the insert_db route.
 
-#### CSS helpers
 **.size-* (30,50,80,100)** sets the width of an element
 **.padding-* (5,10,15)** set padding on an element (div)
 
