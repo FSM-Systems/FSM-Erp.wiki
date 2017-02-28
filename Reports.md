@@ -1,3 +1,41 @@
-To do..
+### Report creation
 
-reports have to have a header and footer. Then we define how many lines will fit and we print 1 page per x amount of lines
+Custom reports can be added to the app. There is a predefined route that accepts a series of parameters which will be used to build and print the report
+
+```
+/reports/print_report/rep_template/:rep_template/rep_name/:rep_name/view/:view/param_name/:param_name/param/:param
+``` 
+
+#### How to build a report:
+
+Create the view in the database that returns the required data for the report. The view has to contain all the reports data as we will filter it with a parameter in the route.
+
+```
+create view vw_rep.... as
+select a,b,c from table
+```
+
+Add a button where report has to be printed with **id="btn-print"** containing the following attributes:
+```
+-rep_template="the report template in /reports/ folder" 
+-rep_name="the header/title of the report" 
+-dbview="the view that provides data from the database" 
+-param_name="the column in the view used to filter the data"  
+-param="the actual value of the column required"
+```
+
+Create the template for the report using PUG language. A **template.pug** file is included in the /reports/ directory. Copy and rename it, then edit it adding the required html.
+
+The template will import the header and footers from the same director which contain a basic layout. These can be edited too, remember that they will change in **ALL** reports.
+
+#### Report Configuration
+The **appconfig.js** file contains a section with configuration options for the reports:
+
+```
+config.report_logo = ''; The logo to print o the report. This can be different from the application logo
+config.refprefix = 'FSM/§§§§/±±±±/'; This is the format of the reference number on the report (printed on header)
+
+It is used in header.pug and §§§§ is replaced with the year of the date of the current report, which come from a field **data** in the view and ±±±± will be replaced with the numeric month (like the year value).
+```
+
+You can customize this option but be sure to format the data in the report_header.pug file otherwise the app will fail.
