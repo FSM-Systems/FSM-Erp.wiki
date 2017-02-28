@@ -11,17 +11,19 @@ Custom reports can be added to the app. There is a predefined route that accepts
 Create the view in the database that returns the required data for the report. The view has to contain all the reports data as we will filter it with a parameter in the route.
 
 ```
-create view vw_rep.... as
-select a,b,c from table
+create view vw_stock_rep as
+select id,item,description,qty from table
 ```
 
-Add a button where report has to be printed with **id="btn-print"** containing the following attributes:
+for example if we are creating reports for Good Issued Items, we will select all of them in the view as we will filter the one we want in the report from the route.
+
+Add a button where you want to print report with **id="btn-print"** containing the following attributes:
 ```
 -rep_template="the report template in /reports/ folder" 
--rep_name="the header/title of the report" 
--dbview="the view that provides data from the database" 
--param_name="the column in the view used to filter the data"  
--param="the actual value of the column required"
+-rep_name="the header/title of the report" (Example GOODS ISSUED NOTES or STOCK INVENTORY)
+-dbview="the view that provides data from the database" (from example view in this wiki: vw_stock_rep)
+-param_name="the column in the view used to filter the data" (Eg. id)
+-param="the actual value of the column required" (eg. 10, this will cause **where id=10** to be used in the view)
 ```
 
 Create the template for the report using PUG language. A **template.pug** file is included in the /reports/ directory. Copy and rename it, then edit it adding the required html.
