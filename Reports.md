@@ -18,13 +18,13 @@ select id,item,description,qty from table
 for example if we are creating reports for Good Issued Items, we will select all of them in the view as we will filter the one we want in the report from the route.
 
 Add a button where you want to print report with **id="btn-print"** containing the following attributes:
-```
--rep_template="the report template in /reports/ folder" 
--rep_name="the header/title of the report" (Example GOODS ISSUED NOTES or STOCK INVENTORY)
--dbview="the view that provides data from the database" (from example view in this wiki: vw_stock_rep)
--param_name="the column in the view used to filter the data" (Eg. id)
--param="the actual value of the column required" (eg. 10, this will cause **where id=10** to be used in the view)
-```
+
+>rep_template="the report template in /reports/ folder" 
+>rep_name="the header/title of the report" (Example GOODS ISSUED NOTES or STOCK INVENTORY)
+>dbview="the view that provides data from the database" (from example view in this wiki: vw_stock_rep)
+>param_name="the column in the view used to filter the data" (Eg. id)
+>param="the actual value of the column required" (eg. 10, this will cause **where id=10** to be used in the view)
+
 
 Create the template for the report using PUG language. A **template.pug** file is included in the /reports/ directory. Copy and rename it, then edit it adding the required html.
 
