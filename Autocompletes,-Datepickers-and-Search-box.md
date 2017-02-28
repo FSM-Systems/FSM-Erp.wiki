@@ -58,6 +58,10 @@ Do not use the \_txt field as this will send the text and make the update fail u
 
 **Use autocompletes when data has to be pulled from the server. You can use \<select> elements only if you declare the options in the code.**
 
+### Datepicker
+
+To add a date picker to any input field add the **.datepicker** class. 
+
 ### Database Searchbox
 
 Adding a searchbox to any table requires to include **views/addons/searchbox.pug** in the page and position where to apply the searchbox. A hidden input field has to be added on the page that defines the parameters of the search box as follows:
