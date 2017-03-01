@@ -39,6 +39,8 @@ param_name="the column in the view used to filter the data"
 param="the actual value of the column required" 
 (eg. 10, this will cause **where id=10** to be used in the view)
 ```
+Example (PUG):
+>/button.btn.btn-warning(type="button" id="btn-print" rep_template="goods_issue_note" rep_name="GOODS ISSUE NOTE" dbview="vw_goods_issue_notes_print" param_name="ginid"  param=gin) CONFIRM AND PRINT GOODS ISSUE NOTE
 
 Create the template for the report using PUG language. A **template.pug** file is included in the /reports/ directory. Copy and rename it, then edit it adding the required html.
 
