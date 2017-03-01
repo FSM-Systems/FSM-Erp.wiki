@@ -46,6 +46,9 @@ Create the template for the report using PUG language. A **template.pug** file i
 
 The template will import the header and footers from the same director which contain a basic layout. These can be edited too, remember that they will change in **ALL** reports.
 
+#### Action on report printing
+Custom actions with jQuery can be added to the **.click()** even of the button in the template where the button is placed. Adding the custom action will fire both the report print and the action.
+
 #### Report Configuration
 The **appconfig.js** file contains a section with configuration options for the reports:
 
