@@ -5,12 +5,16 @@ Custom reports can be added to the app. There is a predefined route that accepts
 ```
 /reports/print_report/rep_template/:rep_template/rep_name/:rep_name/view/:view/param_name/:param_name/param/:param
 
+confirm_message: the message to display to user in confirmation dialog (optional, default text: Print Report?)
 rep_template: the template to use for the report
 rep_name: the name to display in the report
 rep_view: the view (or table) to use in the database for the report data
 param_name: the name of the column to filter in the view or table that returns data
 param: the value to filer in param_name
 ``` 
+
+#### Confirmation dialog
+The confirmation dialog text can be customized with the attribute **confirm_message**. This will set the text in the confirm dialog. Useful when need to change the text for a different type of report print (eg. Reprint a report)
 
 #### How to build a report:
 
