@@ -7,7 +7,6 @@ Custom reports can be added to the app. There is a predefined route that accepts
 
 rep_template: the template to use for the report
 rep_name: the name to display in the report
-rep_print_name: the name to use when saving the report (if as PDF)
 rep_view: the view (or table) to use in the database for the report data
 param_name: the name of the column to filter in the view or table that returns data
 param: the value to filer in param_name
