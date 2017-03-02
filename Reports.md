@@ -50,7 +50,7 @@ The template will import the header and footers from the same director which con
 Custom actions with jQuery can be added to the **.click()** even of the button in the template where the button is placed. 
 In the page where the report print button is placed add a function called **report_extra_handler()**
 
-**DO NOT ADD IT I THE jQuery $(document).ready() initiazlizer as this has to be a GLOBAL function**
+**Do not add it in the jQuery $(document).ready() initializer as this has to be a GLOBAL function**
 
 Example:
 ```
@@ -87,7 +87,7 @@ function report_extra_handler() {
 
 The library will check if the function exists. If it is found then the function will be executed before printing the report and if it returns **OK** then the printing will launch. The function has to always return **OK** in order to be successful and print. If any other value is returned the error will be displayed in an alert box.
 
-If the function is not defined the report will print directly.
+If the function is not defined the report will print directly without evaluating the function.
 
 #### Report Configuration
 The **appconfig.js** file contains a section with configuration options for the reports:
