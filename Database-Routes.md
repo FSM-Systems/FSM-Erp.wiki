@@ -81,6 +81,8 @@ Extra attributes will have to be added in the button tag.
 dbcolid="primary key column of the row to delete"... As per update route
 
 dbcolidval="value of the primary key to idetify the deleted row"...
+
+call_back_func="name of the function to call on success"
 ```
 
 We also have to identify the table from where to delete. This is done by adding a hidden element in the page:
@@ -90,3 +92,6 @@ We also have to identify the table from where to delete. This is done by adding 
 ```
 
 If deleting from a main page then **dbtable** is the appropriate tag to use. If we have to delete from a details page then the id will change to **dbtable-det** and we have to add an extra attribute **is-detail="true"** to the input as we might need to identify both the normal table and the detail table on the page. The function will take care of deleting the correct row from the correct tables.
+
+#### Callback function
+If the attribute **call_back_func** is set the function name in the attribute will be executed once the deletion is done. The function has to be a **global function** so it must not be defined in the **jQuery document.ready function**
