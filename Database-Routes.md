@@ -51,8 +51,13 @@ Every table will record the last user to modify or create the record and a hidde
 The session value will come from express.js framework and passed to the pug template
 
 After a successful insert we can reload the main page in **#workspace** div by adding the hidden input.
+```
+<input type="hidden" id="apppage" value="route_to_reload">
+```
 
-#### Calling another page after a successful insert.
+If we do not want to reload any page we can simply change the value of the input field to **noreload**
+
+#### Calling another page after a successful insert in the details (#divnewitem).
 To load another page in the details section after a successful insert a hidden input element has to be added to the main page calling the insert:
 ```
 input.nodb(type="hidden" id="next_page_det" value="<route to call and load in #newitemdiv after successful insert>")
@@ -60,15 +65,8 @@ input.nodb(type="hidden" id="next_page_det" value="<route to call and load in #n
 Example:
 
 input.nodb(type="hidden" id="next_page_det" value="/btn-setup/add_to_goods_received_note/param/")
-
+```
 This will load the insert goods issue note template into the **#divnewitem** after the goos issue notes has been created. Note the the parameter value is omitted as this will be automatically added as this parameter will be added automatically when the insertion on main page happens (the value if the newly inserted record is returned from the database route and sent back, then automatically added to the route)
-```
-
-```
-<input type="hidden" id="apppage" value="route_to_reload">
-```
-
-If we do not want to reload we can simply change the value of the input field to **noreload**
 
 ### /api/db/delete_db_field
 This route will delete a complete row from a table in the database. The **.btn-delete** class has to be added to the button triggering it in order to work. 
