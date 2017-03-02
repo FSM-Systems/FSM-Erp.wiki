@@ -47,7 +47,47 @@ Create the template for the report using PUG language. A **template.pug** file i
 The template will import the header and footers from the same director which contain a basic layout. These can be edited too, remember that they will change in **ALL** reports.
 
 #### Action on report printing
-Custom actions with jQuery can be added to the **.click()** even of the button in the template where the button is placed. Adding the custom action will fire both the report print and the click event.
+Custom actions with jQuery can be added to the **.click()** even of the button in the template where the button is placed. 
+In the page where the report print button is placed add a function called **report_extra_handler()**
+
+**DO NOT ADD IT I THE jQuery $(document).ready() initiazlizer as this has to be a GLOBAL function**
+
+Example:
+```
+function report_extra_handler() {
+	var ret;
+	$.ajax({
+		async: false, // To return values from nested function
+		url: '/wh/goods_issue_note_confirm',
+		data: {
+			gin: "#{gin}",
+		},
+		success: function (data) {
+			if (data == "OK") {
+				$("#succesfull_db").slideDown().delay(600).slideUp();
+				// Disable edit and delete buttons as we have saved the good issued note data@ and inputs
+				$("#btn_del_#{gin}").attr("disabled", true);
+				$("#btn_edit_#{gin}").attr("disabled", true);
+				$("#t_#{gin}_txt").attr("disabled", true);
+				$("#b_#{gin}_txt").attr("disabled", true);
+				$("#nt_#{gin}").attr("disabled", true);
+				ret = "OK"
+			} else {
+				alert(JSON.stringify(data));
+				ret = "ERR"
+			}
+		}, 
+		error: function () {
+			$("#error_db").slideDown().delay(1000).slideUp();
+		}		
+	})
+	return ret;
+}
+```
+
+The library will check if the function exists. If it is found then the function will be executed before printing the report and if it returns **OK** then the printing will launch. The function has to always return **OK** in order to be successful and print. If any other value is returned the error will be displayed in an alert box.
+
+If the function is not defined the report will print directly.
 
 #### Report Configuration
 The **appconfig.js** file contains a section with configuration options for the reports:
