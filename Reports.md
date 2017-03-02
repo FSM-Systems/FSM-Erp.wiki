@@ -54,9 +54,9 @@ The **appconfig.js** file contains a section with configuration options for the 
 
 ```
 config.report_logo = ''; The logo to print o the report. This can be different from the application logo
-config.refprefix = 'FSM/§§§§/±±±±/'; This is the format of the reference number on the report (printed on header)
+config.refprefix = 'FSM/***type***/***year***/***month***'; This is the format of the reference number on the report (printed on header)
 
-It is used in header.pug and §§§§ is replaced with the year of the date of the current report, which come from a field **data** in the view and ±±±± will be replaced with the numeric month (like the year value).
+It is used in header.pug and ***year*** is replaced with the year of the date of the current report, which come from a field **data** in the view and ***month*** will be replaced with the numeric month (like the year value) and ***type*** can be replace with the type of report (such as GIN.. goods issue note, GRN... goods received note etc).
 ```
 
 You can customize this option but be sure to format the data in the report_header.pug file otherwise the app will fail.
