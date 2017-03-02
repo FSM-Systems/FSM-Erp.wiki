@@ -82,7 +82,7 @@ dbcolid="primary key column of the row to delete"... As per update route
 
 dbcolidval="value of the primary key to idetify the deleted row"...
 
-call_back_func="name of the function to call on success"
+call_back_func="name of the function to call on delete success"
 ```
 
 We also have to identify the table from where to delete. This is done by adding a hidden element in the page:
