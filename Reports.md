@@ -15,7 +15,7 @@ param: the value to filer in param_name
 
 #### Confirmation dialog
 The confirmation dialog text can be customized with the attribute **confirm_message**. This will set the text in the confirm dialog. Useful when need to change the text for a different type of report print (eg. Reprint a report).
-The default value if not set is: **Print Report?**
+The default value if the attribute is not set is: **Print Report?**
 
 #### How to build a report:
 
