@@ -46,4 +46,6 @@ For the autocomplete to work we need to add a hidden input after the element for
 
 **.height-* (20,20,80,200)** set height of element
 
+**.datatable-small** Applied only to tables sets the font of the headers (th) to 12px and the font of the body (td) to 11px.
+
 
