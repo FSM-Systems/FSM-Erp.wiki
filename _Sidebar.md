@@ -1,4 +1,4 @@
-![](https://fsm.co.tz/img/logo.png)
+![](https://fsm.co.tz/img/erp.png)
 [[Start page|start-page]]
 
 [[Desktop|desktop]]
