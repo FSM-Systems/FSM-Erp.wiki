@@ -1,2 +1,2 @@
-![](https://fsm.co.tz/img/main.png)
+![](https://fsm.co.tz/img/logo.png)
 ***
