@@ -1,3 +1,3 @@
 ![](https://fsm.co.tz/img/logo.png)
 ***
-* [test](google.com)
+[[my internal link|internal-ref]]
