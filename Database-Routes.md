@@ -63,7 +63,7 @@ This will load the insert goods issue note template into the **#divnewitem** aft
 This route will delete a complete row from a table in the database. The **.btn-delete** class has to be added to the button triggering it in order to work. 
 
 ```
-<button class="btn-delete etc etc"....>
+button.btn-delete(dbcolid="".... )
 ```
 
 Extra attributes will have to be added in the button tag.
@@ -79,7 +79,7 @@ call_back_func="name of the function to call on delete success"
 We also have to identify the table from where to delete. This is done by adding a hidden element in the page:
 
 ```
-<input type="hidden" id="dbtable" value="table_name">
+input(type="hidden" id="dbtable" value="table_name")
 ```
 
 If deleting from a main page then **dbtable** is the appropriate tag to use. If we have to delete from a details page then the id will change to **dbtable-det** and we have to add an extra attribute **is-detail="true"** to the input as we might need to identify both the normal table and the detail table on the page. The function will take care of deleting the correct row from the correct tables.
