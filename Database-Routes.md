@@ -45,13 +45,13 @@ Besides the form data extra hidden inputs are required in the form for the funct
 Define the table to insert into
 
 ```
-input(type="hidden" id="dbtable" value="table_to_insert_in_db")
+input(type="hidden" name="dbtable" value="table_to_insert_in_db") **note name attribute and not id**
 ```
 
 Define the primary key column, as this will confirm insertion and send an alert back to the user
 
 ```
-input(type="hidden" id="returnid" value="serial_id_of_the_table")
+input(type="hidden" id="returnid" value="serial_id_of_the_table") **note name attribute and not id**
 ```
 
 The session value will come from express.js framework and passed to the pug template
