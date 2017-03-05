@@ -34,6 +34,12 @@ The data will be serialized from the form and passed to the route via **jQuery.a
 btn.btn-*(type="button" id="btninsert")
 ```
 
+### CSRF Security
+**In order to secure the AJAX call, a CSRF token must be inserted in the form:**
+```
+input(type="hidden" name="_csrf" value=_csrf)
+```
+
 Besides the form data extra hidden inputs are required in the form for the function to successfully update the database:
 
 Define the table to insert into
