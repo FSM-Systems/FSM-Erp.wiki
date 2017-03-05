@@ -28,7 +28,7 @@ The route will insert data in a table from a form on the page. A form will have 
 ```
 form.<extra classes>(id="frmnewitem")
 ```
-The data will be serialized from the form and passed to the route via **jQuery.ajax**. The insertion will fire on a form that has a button with **.btninsert** id for the main page and a **.btninsert-det** id for details pages.
+The data will be serialized from the form and passed to the route via **jQuery.ajax**. The insertion will fire on a form that has a button with **id="btninsert"** id for the main page and **id="btninsert-det"** id for details pages.
 
 Besides the form data extra hidden inputs are required in the form for the function to successfully update the database:
 
